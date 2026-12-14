@@ -1,4 +1,7 @@
 # Changelog
+## v26.4.0+port
+- Update to MC 26.4.
+
 ## v26.3.0+port
 - Unofficial port to MC 26.3 by Samouxx, Fabric only.
 
